@@ -1,0 +1,11 @@
+# Esta aplicación usa únicamente la biblioteca estándar de Python.
+# No se requiere instalar dependencias externas.
+#
+# Python >= 3.10 recomendado (por el uso de X | Y en type hints)
+#
+# Módulos estándar utilizados:
+#   tkinter       — Interfaz gráfica
+#   urllib        — Peticiones HTTP
+#   json          — Parseo de respuestas API
+#   threading     — Peticiones asíncronas
+#   datetime      — Formateo de fechas
